@@ -222,7 +222,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .idea/
+# артефакты Playwright
 test-results/
 playwright-report/
+# сохранённая авторизация не должна попадать в Git
 playwright/.auth/
+# копии файлов после tools/restore_checkpoint.py
 _backup/
